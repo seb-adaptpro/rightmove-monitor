@@ -1,10 +1,10 @@
 # Rightmove investment shortlist - new matches
 
-## 1. | 1/15
-- Address: Fallowfield, Wellingborough, Northamptonshire
-- Score: **97**
-- Price: £295,000
+## 1. | 1/19
+- Address: Millholm Road, Desborough, Kettering
+- Score: **56**
+- Price: £260,000
 - Bedrooms: 3
-- Type: detached
-- Why it matched: within budget (£295,000), 3 bedrooms, detached, location match, investment signals: reduced, motivated seller, renovation project, config signals: reduced, motivated seller, negative signals: leasehold
-- Link: https://www.rightmove.co.uk/properties/95642133#/?channel=RES_BUY
+- Type: semi-detached
+- Why it matched: within budget (£260,000), 3 bedrooms, semi-detached, location match, investment signals: reduced, config signals: reduced, negative signals: leasehold
+- Link: https://www.rightmove.co.uk/properties/95834415#/?channel=RES_BUY
