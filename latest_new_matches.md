@@ -1,19 +1,10 @@
 # Rightmove investment shortlist - new matches
 
-## 1. | | 1/34
-- Address: Velocette Way, St Giles Park, Duston, Northampton, NN5
-- Score: **67**
-- Price: £205,000
-- Bedrooms: 2
-- Type: semi-detached
-- Why it matched: within budget (£205,000), 2 bedrooms, semi-detached, location match, investment signals: chain free, development opportunity, negative signals: apartment, leasehold
-- Link: https://www.rightmove.co.uk/properties/94400142#/?channel=RES_BUY
-
-## 2. | | 1/12
-- Address: Hammond Close, Weldon, Corby
-- Score: **61**
-- Price: £180,000
-- Bedrooms: 2
-- Type: terraced
-- Why it matched: within budget (£180,000), 2 bedrooms, terraced, location match, investment signals: investment opportunity, negative signals: leasehold
-- Link: https://www.rightmove.co.uk/properties/95968338#/?channel=RES_BUY
+## 1. | 1/15
+- Address: Fallowfield, Wellingborough, Northamptonshire
+- Score: **97**
+- Price: £295,000
+- Bedrooms: 3
+- Type: detached
+- Why it matched: within budget (£295,000), 3 bedrooms, detached, location match, investment signals: reduced, motivated seller, renovation project, config signals: reduced, motivated seller, negative signals: leasehold
+- Link: https://www.rightmove.co.uk/properties/95642133#/?channel=RES_BUY
