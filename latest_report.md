@@ -1,19 +1,19 @@
 # Rightmove investment shortlist - all current matches
 
-## 1. | | 1/7
-- Address: Burdock Street Corby NN17 5JJ
-- Score: **47**
-- Price: £305,000
-- Bedrooms: 4
-- Type: detached
-- Why it matched: within budget (£305,000), 4 bedrooms, detached, location match, config signals: cash, negative signals: leasehold
-- Link: https://www.rightmove.co.uk/properties/93333063#/?channel=RES_BUY
+## 1. | 1/21
+- Address: Avenue Road, Blackheath, Rowley Regis, West Midlands
+- Score: **77**
+- Price: £180,000
+- Bedrooms: 3
+- Type: terraced
+- Why it matched: within budget (£180,000), 3 bedrooms, terraced, location match, investment signals: reduced, motivated seller, config signals: reduced, motivated seller, negative signals: leasehold
+- Link: https://www.rightmove.co.uk/properties/96085968#/?channel=RES_BUY
 
-## 2. | 1/22
-- Address: Fox Street, Rothwell, Kettering, Northamptonshire, NN14 6AN
-- Score: **41**
-- Price: £330,000
-- Bedrooms: 2
-- Type: house
-- Why it matched: within budget (£330,000), 2 bedrooms, less preferred type: house, location match, investment signals: reduced, config signals: reduced, negative signals: leasehold
-- Link: https://www.rightmove.co.uk/properties/96594357#/?channel=RES_BUY
+## 2. | 1/11
+- Address: Noble Avenue, Irthlingborough
+- Score: **59**
+- Price: £250,000
+- Bedrooms: 3
+- Type: terraced
+- Why it matched: within budget (£250,000), 3 bedrooms, terraced, location match, investment signals: reduced, config signals: cash, reduced, negative signals: leasehold
+- Link: https://www.rightmove.co.uk/properties/96088860#/?channel=RES_BUY
