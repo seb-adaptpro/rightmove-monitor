@@ -1,10 +1,10 @@
 # Rightmove investment shortlist - all current matches
 
-## 1. | | 1/14
-- Address: Tiled House Lane, Brierley Hill
-- Score: **55**
-- Price: £200,000
-- Bedrooms: 3
-- Type: semi-detached
-- Why it matched: within budget (£200,000), 3 bedrooms, semi-detached, location match, investment signals: reduced, config signals: reduced, negative signals: leasehold
-- Link: https://www.rightmove.co.uk/properties/90182100#/?channel=RES_BUY
+## 1. | 1/7
+- Address: Edith Street, Northampton
+- Score: **21**
+- Price: £125,000
+- Bedrooms: 1
+- Type: house
+- Why it matched: within budget (£125,000), only 1 bedrooms, less preferred type: house, location match, investment signals: reduced, investment opportunity, development opportunity, config signals: reduced, negative signals: flat, apartment, leasehold
+- Link: https://www.rightmove.co.uk/properties/91206627#/?channel=RES_BUY
